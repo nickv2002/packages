@@ -1,0 +1,47 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Wed, 02 Dec 2026 03:58:58 +0000
+Description: Packages by nickv2002
+Label: nickv2002
+Origin: nickv2002
+Suite: stable
+MD5Sum:
+ f0efd16c9a2012b5e73d4f6e1af97478             2823 main/binary-amd64/Packages
+ fd60c4cab4047facf9d58538badab4f8             1071 main/binary-amd64/Packages.gz
+ 2cc1aa5d95e20b5cfcecc9381aeffb2a             2823 main/binary-arm64/Packages
+ 84c3772894f24c18399aeeacb60f9537             1071 main/binary-arm64/Packages.gz
+SHA1:
+ 604744ed8d248dbbcba585c793b671a687730ceb             2823 main/binary-amd64/Packages
+ 4e490949a2e9a0c87d6f5176bd8acbb26b685ff3             1071 main/binary-amd64/Packages.gz
+ 01565ad64b3e0e29fc1e21774926194692a8df7f             2823 main/binary-arm64/Packages
+ 1cb314b4c003b0c627a08796166366b31a30e50c             1071 main/binary-arm64/Packages.gz
+SHA256:
+ fd4d70b9fca3999e13ce43c772745524875f4c39e40e4b0cf91ab3ff52c9d0c4             2823 main/binary-amd64/Packages
+ 49630d06bccf198a0d66e2316ce9e0b66690218a6b1b91275e45e38046177e83             1071 main/binary-amd64/Packages.gz
+ 430136075141e3e38bb65ad66aebad50ade57a870016c2fa971f79f7a5579a67             2823 main/binary-arm64/Packages
+ d194454c19b153a5d0a39e0dd87ec3fda05bbd3162533da92a4fe03160f48955             1071 main/binary-arm64/Packages.gz
+SHA512:
+ a016b8d7949634d305397beb22c14a71c289d91fb5fe232442ca52c59724c2e3149044eb50e8543de1dda50047bc36bc237999cfc308a3b731827fb90bfeb366             2823 main/binary-amd64/Packages
+ 199df3c55da634dd31e03e1413fd9ced8b133cab86512a3a11674ded25252958d70d11b0942f7feb542301b0a09b658c82fd45f55dbfc523cff6d8119260ff78             1071 main/binary-amd64/Packages.gz
+ 1af8912994ea148718ded736a5615fbb199a7b7ac6226e7d3ba0e9385440c6ac7ebbe9353d295e6fdf7473f6208d80351fd3ac8812b2b210b90efe730f981673             2823 main/binary-arm64/Packages
+ e573e237c5bac2e0e1be7d8db2638ee41a619df0c0391e0f0f8dd184d4f95efd66b623e4e7ba2567c7c60422a6808876bcd70bfef75843bf8b2d7a11ef2cde66             1071 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEAfkzVXSblsEdErFNY+VBnHmY3FgFAmsPl4IACgkQY+VBnHmY
+3FhxFxAArCNvJuMfGeExj+Qs34naoneaoyOSluOIj2lwdMcJ251UvaiWV6fhGUwp
+IOLkyJHeU7f6n1XQkcPmYIEZQtTyESYYNknH66pnM8JnhE9i6Q4/9LeQqn4gieSI
++Apkq0UJfzEQ2QZ7qkLzm94f9h1/9LCJ35Jt3Gpzrn1rOWBop8tg6dBlaJX1Mg/w
+1T0Z0HLunklLeSOScIa+IPe7/HONLJ/xqCVzYmyHC8p3I/SqR/yRTcVpX/GnjO6t
+lWM8EyWrvtmsFqg6ZZMhAGEyIk0wNI+f+JxEjuY8DRkqkX/ldAyz3DQsCYVD9Ezd
+fQwe8e5p4VQ3a6lKXhgRs6z3hYHraNUdN/nSHiTLACUXrBgTLOdhruvf3fpghCVp
+d3Hen74ueHCoc14jW0LnnGuQYNS0NsmxmMMHfdpqcxnWj2SD1ShC8Y+63GVWsOyW
+37VG6CsvsKRKhVew5G6g3kNBY+wxSCDkW3Y8yc2Q4AoHJAzpnFsX0b/Sy+sO7uTd
+UdCzdkv6qnLHlIfiXbahuJXtnsxpVVK5G6pTKM2AhsoiqIh7I4UQTmh0Ma/tVfUy
+Xdd4zlrYfjQ6FxZKxvn0m93QCeKsb/u0M9gUt6UZoC1Nps0CWp2R/5YcwOKfkswb
+8kan7EKit8N6XT79O/xwi1VqB9xmFAucLLFGUMFoaHxT7Nq0unw=
+=/ZyF
+-----END PGP SIGNATURE-----

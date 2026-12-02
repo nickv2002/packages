@@ -1,0 +1,58 @@
+Package: imgcompress
+Architecture: amd64
+Version: 2026.11.28.2
+Priority: optional
+Section: graphics
+Maintainer: Nick Vance <704392+nickv2002@users.noreply.github.com>
+Bugs: https://github.com/nickv2002/ImageCompress/issues
+Installed-Size: 38283
+Filename: pool/main/i/imgcompress/imgcompress_2026.11.28.2_amd64.deb
+Size: 15935128
+MD5sum: 2818145b364b8ae3cc53e04235a3e9dd
+SHA1: 06ea9a7e18bfdde0e0451bfe344d5c6ed4e51f6e
+SHA256: 6103c7ba6618bc222324d8eb4d3ed235f2f6f575895e9d76a2f88cdded0c4909
+SHA512: aeab7ae299d19097c49da1b50c3cd92e6cde4aa729d3712903ee438f6e34f47a833341771ed17dcd43c50b32a3cd2cb8b30ca1076ca80c2f0edb3149c15008dc
+Homepage: https://nickv2002.github.io/ImageCompress/
+Description: Compress and convert images (PNG, JPEG, WebP, GIF, AVIF, JPEG XL, HEIC).
+ One static binary with every codec built in; gifsicle is bundled for GIFs.
+
+Package: imgcompress
+Architecture: amd64
+Version: 2026.12.01.1
+Priority: optional
+Section: graphics
+Maintainer: Nick Vance <704392+nickv2002@users.noreply.github.com>
+Bugs: https://github.com/nickv2002/ImageCompress/issues
+Installed-Size: 38463
+Suggests: libheif-examples, libheif-plugin-x265, libheif-plugin-libde265
+Filename: pool/main/i/imgcompress/imgcompress_2026.12.01.1_amd64.deb
+Size: 15999874
+MD5sum: bb754806865d4867ee0ab47bb71ef4d3
+SHA1: 98cabbac9d5a2982b2c882f1bb0e3a1dab5ac192
+SHA256: 4e1c2419733b796ad846d212f65774406d7094bfd59f1b1f04c072b8e58cc18b
+SHA512: 10d40e6a8f142788adb999ac73ae7076a3ea062a4071675578495887ff932516357224d6a15b19189ded8a43ef572d0b1041dc683d6b616d13f321a611c9fa63
+Homepage: https://nickv2002.github.io/ImageCompress/
+Description: Compress and convert images (PNG, JPEG, WebP, GIF, AVIF, JPEG XL, HEIC).
+ One static binary with the codecs built in; gifsicle is bundled for GIFs.
+ HEIC uses the system's libheif tools (heif-enc, heif-dec) when installed.
+
+Package: imgcompress
+Architecture: amd64
+Version: 2026.12.01.2
+Priority: optional
+Section: graphics
+Maintainer: Nick Vance <704392+nickv2002@users.noreply.github.com>
+Bugs: https://github.com/nickv2002/ImageCompress/issues
+Installed-Size: 38548
+Suggests: libheif-examples, libheif-plugin-x265, libheif-plugin-libde265
+Filename: pool/main/i/imgcompress/imgcompress_2026.12.01.2_amd64.deb
+Size: 16034746
+MD5sum: 9d8fd37ae858f43a681454242a2c76d3
+SHA1: 016feb2de54aa99ff94c9528bebf1f4b17f059ec
+SHA256: 6285b8e13b13a71599d88de47fd636318adbc88053c1c97b1671da7c5d62fc82
+SHA512: bf2c1e40a881670dea822635f91e50075db76435229474fca744cb83dff6fbceddded35c896ee44f0062813ef1ac76ccd3895e2b5ac41b5b39437446645d8369
+Homepage: https://nickv2002.github.io/ImageCompress/
+Description: Compress and convert images (PNG, JPEG, WebP, GIF, AVIF, JPEG XL, HEIC).
+ One static binary with the codecs built in; gifsicle is bundled for GIFs.
+ HEIC uses the system's libheif tools (heif-enc, heif-dec) when installed.
+
